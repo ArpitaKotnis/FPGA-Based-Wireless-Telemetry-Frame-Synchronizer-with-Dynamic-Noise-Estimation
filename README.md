@@ -2,10 +2,14 @@
 
 **A noise-adaptive FPGA receiver demonstrated through a real-time acoustic data link.**
 
-![Verilog](https://img.shields.io/badge/RTL-Verilog-blue)
-![FPGA](https://img.shields.io/badge/FPGA-Intel%20MAX%2010-0071C5)
-![Python](https://img.shields.io/badge/Host-Python-3776AB)
-![Platform](https://img.shields.io/badge/Board-DE10--Lite-lightgrey)
+
+## Authors
+
+- Prachi Gulmire
+- Mrunmyee Saigan
+- Khushi Chavan
+- Arpita Kotnis
+
 
 ## Overview
 
